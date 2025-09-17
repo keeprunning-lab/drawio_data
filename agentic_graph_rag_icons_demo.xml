@@ -1,0 +1,34 @@
+<mxlibrary>
+<category name="Agentic Graph-RAG Icons (Demo)">
+<shape name="Robot">
+<svg>
+<![CDATA[ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"> <rect x="25" y="30" width="50" height="40" rx="6" ry="6" stroke="#222" fill="none" stroke-width="3"/> <rect x="35" y="18" width="30" height="20" rx="4" ry="4" stroke="#222" fill="none" stroke-width="3"/> <circle cx="42" cy="27" r="2.8" fill="#222"/> <circle cx="58" cy="27" r="2.8" fill="#222"/> <rect x="46" y="45" width="8" height="6" rx="1" ry="1" stroke="#222" fill="none" stroke-width="2"/> <line x1="50" y1="76" x2="50" y2="90" stroke="#222" stroke-width="3" stroke-linecap="round"/> <line x1="34" y1="76" x2="24" y2="86" stroke="#222" stroke-width="3" stroke-linecap="round"/> <line x1="66" y1="76" x2="76" y2="86" stroke="#222" stroke-width="3" stroke-linecap="round"/> <line x1="50" y1="18" x2="50" y2="10" stroke="#222" stroke-width="3" stroke-linecap="round"/> <circle cx="50" cy="8" r="2.2" fill="#222"/> </svg> ]]>
+</svg>
+<aspect>variable</aspect>
+</shape>
+<shape name="Database">
+<svg>
+<![CDATA[ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"> <ellipse cx="50" cy="26" rx="30" ry="12" stroke="#222" fill="none" stroke-width="3"/> <path d="M20 26v24c0 6.6 13.4 12 30 12s30-5.4 30-12V26" stroke="#222" fill="none" stroke-width="3"/> <ellipse cx="50" cy="50" rx="30" ry="12" stroke="#222" fill="none" stroke-width="2"/> <path d="M20 50v18c0 6.6 13.4 12 30 12s30-5.4 30-12V50" stroke="#222" fill="none" stroke-width="2"/> <ellipse cx="50" cy="68" rx="30" ry="12" stroke="#222" fill="none" stroke-width="2"/> </svg> ]]>
+</svg>
+<aspect>variable</aspect>
+</shape>
+<shape name="Document">
+<svg>
+<![CDATA[ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"> <path d="M30 12h28l18 18v50a6 6 0 0 1-6 6H30a6 6 0 0 1-6-6V18a6 6 0 0 1 6-6z" stroke="#222" fill="none" stroke-width="3" /> <polyline points="58,12 58,30 76,30" stroke="#222" fill="none" stroke-width="3" /> <line x1="38" y1="46" x2="62" y2="46" stroke="#222" stroke-width="2" stroke-linecap="round"/> <line x1="38" y1="56" x2="62" y2="56" stroke="#222" stroke-width="2" stroke-linecap="round"/> <line x1="38" y1="66" x2="62" y2="66" stroke="#222" stroke-width="2" stroke-linecap="round"/> </svg> ]]>
+</svg>
+<aspect>variable</aspect>
+</shape>
+<shape name="ChatBubble">
+<svg>
+<![CDATA[ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"> <rect x="14" y="20" width="72" height="52" rx="10" ry="10" stroke="#222" fill="none" stroke-width="3"/> <path d="M30 72 L24 84 L38 74" stroke="#222" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/> <line x1="32" y1="38" x2="68" y2="38" stroke="#222" stroke-width="2" stroke-linecap="round"/> <line x1="32" y1="50" x2="56" y2="50" stroke="#222" stroke-width="2" stroke-linecap="round"/> </svg> ]]>
+</svg>
+<aspect>variable</aspect>
+</shape>
+<shape name="CheckMark">
+<svg>
+<![CDATA[ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"> <circle cx="50" cy="50" r="36" stroke="#222" fill="none" stroke-width="3"/> <path d="M30 52 L44 66 L70 34" stroke="#222" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/> </svg> ]]>
+</svg>
+<aspect>variable</aspect>
+</shape>
+</category>
+</mxlibrary>
